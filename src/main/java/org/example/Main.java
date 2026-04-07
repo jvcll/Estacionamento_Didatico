@@ -25,7 +25,7 @@ public class Main {
             opcaoS.nextLine();
             switch (opcao){
                 case 1:
-
+                    IO.println("Case 1");
                     break;
 
                 case 2:
