@@ -6,46 +6,54 @@ public class Main {
 
         int opcao;
         int totalVagas;
-        IO.println("Digite o numero de vagas: ");
-        Scanner totalVagasS = new Scanner(System.in);
-        totalVagas = totalVagasS.nextInt();
-        totalVagasS.nextLine();
+        String placa;
+        String modelo;
+        IO.print("Digite o numero de vagas: ");
+        Scanner scanner = new Scanner(System.in);
+        totalVagas = scanner.nextInt();
+        scanner.nextLine();
 
         Estacionamento estacionamento = new Estacionamento(totalVagas);
         do{
+
             IO.println("Menu do Estacionamento");
             IO.println("1 - Registrar Estrada");
             IO.println("2 - Registrar Saida");
             IO.println("3 - Exibir Vagas Livres");
-            IO.println("4 - Exibir Veiculos Registrados");
-            IO.println("5 - Sair");
-            IO.print("opcao: ");
-            Scanner opcaoS = new Scanner(System.in);
-            opcao = opcaoS.nextInt();
-            opcaoS.nextLine();
+            IO.println("4 - Sair");
+            IO.print("Opcao: ");
+            opcao = scanner.nextInt();
+            scanner.nextLine();
             switch (opcao){
                 case 1:
-                    IO.println("Case 1");
+                    IO.println("######Registrando entrada######");
+                        IO.print("Digite a placa do carro: ");
+                        placa = scanner.nextLine();
+                        scanner.nextLine();
+                        IO.print("Digite a modelo do carro: ");
+                        modelo = scanner.nextLine();
+                        scanner.nextLine();
+                        Veiculo veiculo = new Veiculo(placa, modelo);
+                        estacionamento.registrarEntrada(veiculo);
                     break;
 
                 case 2:
+                    IO.println("######Registrando saida######");
 
                     break;
 
                 case 3:
-
+                    IO.println("######Consultando Vagas Livres######");
+                    estacionamento.exibirVagas();
                     break;
 
                 case 4:
-
-                    break;
-                case 5:
-                    IO.println("Saindo");
+                    IO.println("######Saindo######");
                     break;
 
                 default:
                     IO.println("Digite novamente");
             }
-        }while(opcao != 5);
+        }while(opcao != 4);
     }
 }
