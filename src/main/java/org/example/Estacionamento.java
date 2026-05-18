@@ -27,9 +27,13 @@ public class Estacionamento {
     }
 
     public void registrarEntrada(Veiculo veiculo){
+        for(Vaga vaga : this.vagas){
+            if(!vaga.isOcupada()){
+                vaga.estacionar(veiculo);
+            }
+
+        }
     }
-    public ArrayList<Vaga> getVagas() {
-        return vagas;
-    }
+
 
 }

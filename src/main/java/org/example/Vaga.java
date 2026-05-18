@@ -27,11 +27,7 @@ public class Vaga {
     public boolean isOcupada() {
         return ocupada;
     }
-    public Veiculo getVeiculoEstacionado() {
-        return veiculoEstacionado;
-    }
 
-    public void setVeiculoEstacionado(Veiculo veiculoEstacionado) {
-        this.veiculoEstacionado = veiculoEstacionado;
-    }
+
+
 }
