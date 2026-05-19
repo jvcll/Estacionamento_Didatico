@@ -4,8 +4,8 @@ import java.util.Scanner;
 public class Main {
     static void main() {
 
-        int opcao;
-        int totalVagas;
+        int opcao = 0;
+        int totalVagas, i = 0;
         String placa;
         String modelo;
         IO.print("Digite o numero de vagas: ");
@@ -24,22 +24,24 @@ public class Main {
             IO.print("Opcao: ");
             opcao = scanner.nextInt();
             scanner.nextLine();
+
             switch (opcao){
                 case 1:
-                    IO.println("######Registrando entrada######");
+                    if(i<=totalVagas) {
+                        IO.println("######Registrando entrada######");
                         IO.print("Digite a placa do carro: ");
                         placa = scanner.nextLine();
-                        scanner.nextLine();
                         IO.print("Digite a modelo do carro: ");
                         modelo = scanner.nextLine();
-                        scanner.nextLine();
                         Veiculo veiculo = new Veiculo(placa, modelo);
                         estacionamento.registrarEntrada(veiculo);
+                    }
                     break;
 
                 case 2:
                     IO.println("######Registrando saida######");
-
+                        placa = scanner.nextLine().trim();
+                        estacionamento.registarSaida(placa);
                     break;
 
                 case 3:

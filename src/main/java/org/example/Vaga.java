@@ -28,6 +28,7 @@ public class Vaga {
         return ocupada;
     }
 
-
-
+    public Veiculo getVeiculoEstacionado() {
+        return veiculoEstacionado;
+    }
 }

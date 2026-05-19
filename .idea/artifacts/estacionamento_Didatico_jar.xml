@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="estacionamento_Didatico:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/estacionamento_Didatico_jar</output-path>
+    <root id="archive" name="estacionamento_Didatico.jar">
+      <element id="module-output" name="estacionamento_Didatico" />
+    </root>
+  </artifact>
+</component>
